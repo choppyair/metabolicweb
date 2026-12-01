@@ -1,11 +1,13 @@
 # Metabolic Research Index
 
 Discover research using bibliographic metadata and scientific classifications.
-This release publishes the held research collection and a separate missing-paper
+This release publishes the held research collection and a separate missing-resource
 collection for metabolic health, food/nutrition and environment research. Missing
 records identify full texts not yet held; a link does not establish that a
-destination provides access. Metabolic-health books are included too. General web pages, unrelated subjects
-and unverified citations are excluded from this public missing collection. Partial
+destination provides access. Metabolic-health books and individually reviewed
+web requests are included too. Web requests appear after an unsuccessful source
+acquisition attempt. Unrelated subjects, unreviewed web links, discussion/archive
+links, videos and unverified citations are excluded. Partial
 indexed sources remain in Held with a coverage note.
 
 Search covers titles, authors, identifiers, descriptions, document types and
