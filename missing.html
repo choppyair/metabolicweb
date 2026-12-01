@@ -7,10 +7,10 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.openalex.org; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="description" content="Discover identified research resources not yet held in the collection.">
-  <meta name="release-manifest" content="releases/b637e403154c3c881fd4843faa781636b14be9e28a241e431936656a1da76cb8/manifest.json">
+  <meta name="release-manifest" content="releases/03704d485074ec442c8f32f90cecdf05b92781ffbcee0b6a540945f8262ded03/manifest.json">
   <title>Missing resources · Metabolic Research Index</title>
   <link rel="stylesheet" href="assets/976e85be1398047e03ed27f0f64480e2ea769fcc92ec851bd20bd2e842d53fca.css">
-  <script type="module" src="assets/4d5a38fd555d53bcff13b668b2dcd19a3759c32365353615f02cde8ab0b9c4bc.js"></script>
+  <script type="module" src="assets/d042d2acddb5ff48997b72f1ffc713446fa3722938e0a7f6276f535984725d98.js"></script>
 </head>
 <body data-catalog="missing">
   <a class="skip-link" href="#results">Skip to results</a>
@@ -18,7 +18,7 @@
     <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">M</span><span>Metabolic<br><strong>Research Index</strong></span></a>
     <nav aria-label="Research collections"><a href="index.html" data-nav="held">Held research</a><a href="missing.html" aria-current="page" data-nav="missing">Missing resources</a></nav>
   </header>
-  <div class="page-heading"><p class="eyebrow">A research discovery catalog</p><h1>Missing resources</h1><p>Metabolic, food and environment papers whose full text is not yet held. Books, general web pages and unverified citations are excluded.</p></div>
+  <div class="page-heading"><p class="eyebrow">A research discovery catalog</p><h1>Missing resources</h1><p>Metabolic, food and environment papers whose full text is not yet held. Related metabolic-health books are included. General web pages and unverified citations are excluded.</p></div>
   <div class="workspace">
     <aside aria-label="Search tools">
       <details id="sidebar" open>
@@ -41,7 +41,7 @@
     </aside>
     <main id="results" tabindex="-1">
       <div class="search-box"><label for="query">Search missing resources</label><input id="query" type="search" placeholder="Title, author, DOI, topic…" autocomplete="off" spellcheck="false"><p class="hint">Every word must match. Search uses literal text, including partial words.</p></div>
-      <div class="results-toolbar"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Loading research…</p><div class="display-controls"><label for="sort">Sort <select id="sort"><option value="title">Title A–Z</option><option value="identifier">Identifier</option><option value="year">Newest year</option></select></label><label for="page-size">Per page <select id="page-size"><option value="25">25</option><option value="50">50</option><option value="100">100</option></select></label></div></div>
+      <div class="results-toolbar"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Loading research…</p><div class="display-controls"><label for="sort">Sort <select id="sort"><option value="title">Title A–Z</option><option value="identifier">Identifier</option><option value="lifo">Recently added (LIFO)</option><option value="year">Newest year</option></select></label><label for="page-size">Per page <select id="page-size"><option value="25">25</option><option value="50">50</option><option value="100">100</option></select></label></div></div>
       <div id="load-error" class="notice error" role="alert" hidden><p id="error-message"></p><button id="reload" type="button">Reload this page</button></div>
       <p id="empty-state" class="notice" hidden>No matching resources. Try fewer words or clear a filter.</p>
       <div id="record-list" aria-busy="true"></div>

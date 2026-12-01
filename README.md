@@ -4,8 +4,8 @@ Discover research using bibliographic metadata and scientific classifications.
 This release publishes the held research collection and a separate missing-paper
 collection for metabolic health, food/nutrition and environment research. Missing
 records identify full texts not yet held; a link does not establish that a
-destination provides access. Books, general web pages, unrelated subjects and
-unverified citations are excluded from this public missing collection. Partial
+destination provides access. Metabolic-health books are included too. General web pages, unrelated subjects
+and unverified citations are excluded from this public missing collection. Partial
 indexed sources remain in Held with a coverage note.
 
 Search covers titles, authors, identifiers, descriptions, document types and
@@ -22,6 +22,10 @@ suggested classifications from matching, filters and displayed tags. Missing
 metadata remains unknown.
 
 Sort by title, identifier or newest publication year, with unknown years last.
+Missing also offers Recently added (LIFO), based on recorded request order. Later
+requests come first, including later items in the same batch; older entries whose
+request dates are unknown follow alphabetically. Publication year is independent
+of request order. Use the Book classification to filter missing books.
 Choose 25, 50 or 100 results per page. The address bar preserves search, filters,
 sort order and pagination for sharing; classification links use stable IDs.
 
