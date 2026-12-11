@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.openalex.org; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Discover research by title, author, identifier and scientific classification.">
+  <meta name="release-manifest" content="releases/fb4f51727294c8a98ee78634558bf6ebbc1f7b7b76dd56ca0da8af7543656faa/manifest.json">
+  <title>Held research · Metabolic Research Index</title>
+  <link rel="stylesheet" href="assets/976e85be1398047e03ed27f0f64480e2ea769fcc92ec851bd20bd2e842d53fca.css">
+  <script type="module" src="assets/955f08e799f46d8c5c0f27cbc0fea906f2c2090bff3d5e3718a3193c4b6729fc.js"></script>
+</head>
+<body data-catalog="held">
+  <a class="skip-link" href="#results">Skip to results</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">M</span><span>Metabolic<br><strong>Research Index</strong></span></a>
+    <nav aria-label="Research collections"><a href="index.html" aria-current="page" data-nav="held">Held research</a><a href="missing.html" data-nav="missing">Missing resources</a></nav>
+  </header>
+  <div class="page-heading"><p class="eyebrow">A research discovery catalog</p><h1>Explore the research</h1><p>Search bibliographic metadata and scientific classifications. Follow a source to read the work.</p></div>
+  <div class="workspace">
+    <aside aria-label="Search tools">
+      <details id="sidebar" open>
+        <summary class="sidebar-toggle">Destinations &amp; filters</summary>
+        <section class="sidebar-section" aria-labelledby="destinations-heading">
+          <h2 id="destinations-heading">Open resources with</h2>
+          <p class="hint">Enabled destinations appear in this order. The first available link opens from a title.</p>
+          <div id="destinations"></div>
+          <details class="custom-editor"><summary>Add a custom destination</summary><div id="new-destination"></div></details>
+          <button id="reset-destinations" type="button" class="text-button">Reset destinations</button>
+          <p id="storage-status" class="hint" role="status"></p>
+        </section>
+        <section class="sidebar-section" aria-labelledby="filters-heading">
+          <div class="section-heading"><h2 id="filters-heading">Classifications</h2><button id="clear-filters" type="button" class="text-button">Clear</button></div>
+          <label class="confirmed-control"><input id="confirmed" type="checkbox"> Confirmed classifications only</label>
+          <p class="hint">Combine filters to narrow results. Suggested classifications are candidates for review.</p>
+          <div id="filters"></div>
+        </section>
+      </details>
+    </aside>
+    <main id="results" tabindex="-1">
+      <div class="search-box"><label for="query">Search held research</label><input id="query" type="search" placeholder="Title, author, DOI, topic…" autocomplete="off" spellcheck="false"><p class="hint">Every word must match. Search uses literal text, including partial words.</p></div>
+      <div class="results-toolbar"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Loading research…</p><div class="display-controls"><label for="sort">Sort <select id="sort"><option value="title">Title A–Z</option><option value="identifier">Identifier</option><option value="year">Newest year</option></select></label><label for="page-size">Per page <select id="page-size"><option value="25">25</option><option value="50">50</option><option value="100">100</option></select></label></div></div>
+      <div id="load-error" class="notice error" role="alert" hidden><p id="error-message"></p><button id="reload" type="button">Reload this page</button></div>
+      <p id="empty-state" class="notice" hidden>No matching resources. Try fewer words or clear a filter.</p>
+      <div id="record-list" aria-busy="true"></div>
+      <nav id="pagination" class="pagination" aria-label="Results pages" hidden><button id="previous-page" type="button">← Previous</button><span id="page-label"></span><button id="next-page" type="button">Next →</button></nav>
+      <noscript><p class="notice">JavaScript is required to search this catalog.</p></noscript>
+    </main>
+  </div>
+  <footer><span>Metadata for discovery. Read the source to assess its findings.</span><a href="README.md">About this catalog</a></footer>
+</body>
+</html>
